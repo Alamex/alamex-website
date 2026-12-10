@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0f1b2d">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K8MTETS33F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K8MTETS33F');
+  </script>
+  <title>Free Search Console Regex Filter Library | Alamex</title>
+  <meta name="description" content="28 free, ready-made Search Console regex filters for questions, comparisons, near me, pricing and more. Copy, paste and segment your queries.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://alamex.com/free-tools/search-console-regex-filters/">
+
+  <meta property="og:title" content="Free Search Console Regex Filter Library | Alamex">
+  <meta property="og:description" content="28 free, ready-made Search Console regex filters for questions, comparisons, near me, pricing and more. Copy, paste and segment your queries.">
+  <meta property="og:url" content="https://alamex.com/free-tools/search-console-regex-filters/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alamex Digital">
+  <meta property="og:image" content="https://alamex.com/images/alamex-logo-1200.png">
+  <meta name="twitter:title" content="Free Search Console Regex Filter Library | Alamex">
+  <meta name="twitter:description" content="28 free, ready-made Search Console regex filters for questions, comparisons, near me, pricing and more. Copy, paste and segment your queries.">
+  <meta name="twitter:card" content="summary">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/style.css?v=20261210c">
+  <link rel="stylesheet" href="/css/gsc-filters.css?v=20261210e">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://alamex.com/free-tools/search-console-regex-filters/#webpage",
+        "url": "https://alamex.com/free-tools/search-console-regex-filters/",
+        "name": "Free Search Console Regex Filter Library | Alamex",
+        "description": "28 free, ready-made Search Console regex filters for questions, comparisons, near me, pricing and more. Copy, paste and segment your queries.",
+        "inLanguage": "en",
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Alamex Digital",
+          "url": "https://alamex.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://alamex.com/apple-touch-icon.png"
+          }
+        },
+        "mainEntity": {
+          "@id": "https://alamex.com/free-tools/search-console-regex-filters/#howto"
+        }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://alamex.com/free-tools/search-console-regex-filters/#howto",
+        "name": "How to use a Search Console regex filter in 60 seconds",
+        "totalTime": "PT1M",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "text": "Open Google Search Console and choose your property."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "text": "Go to Performance, then Search results, and set your date range. Use Compare to see the previous period."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "text": "Click + New, choose Query, then Custom (regex)."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "text": "Copy a regex from the library below and paste it in. Leave the option on \"Matches regex\", unless the filter says \"Doesn't match regex\"."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 5,
+            "text": "Click Apply. The Queries tab now shows only that group."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 6,
+            "text": "Sort by impressions to find queries you are shown for but rarely clicked, and check the position. Queries in positions 8 to 20 are often the quickest wins."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 7,
+            "text": "Repeat with the next filter, or export the table to a spreadsheet to compare periods."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="/" class="logo">Alamex<span>.</span></a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="/" class="nav__link">Home</a>
+        <a href="/about/" class="nav__link">About</a>
+        <a href="/website-design/" class="nav__link">Websites</a>
+        <a href="/seo-services/" class="nav__link">SEO/AEO</a>
+        <a href="/google-ads/" class="nav__link">Google Ads</a>
+        <a href="/use-ai-in-my-business/" class="nav__link">AI for Business</a>
+        <a href="/apps-by-alamex/" class="nav__link">Apps</a>
+        <a href="/contact/" class="btn btn--primary btn--sm">Get in Touch</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container container--narrow">
+      <h1>Free Search Console Regex Filter Library</h1>
+      <p>28 ready-made regex filters to split your Search Console queries into groups that mean something. Copy, paste and segment.</p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section gsc-intro">
+    <div class="container container--narrow">
+      <p>Google Search Console shows the searches that bring people to your site, but the full query list is hard to read as one block. Regex filters let you split it into groups that mean something: questions, comparisons, "near me" searches, price lookups, long-tail phrases and more.</p>
+      <p>This page gives you 28 ready-made filters. Each one comes with the exact regex to paste into Search Console, a short note on what it finds, and one line on what to do with the results. The core set of 23 filters works for any kind of site. A short optional pack of 5 covers dating and local service businesses.</p>
+      <p>Every regex was checked against Search Console's own regex engine (RE2), and each is well under the 4,096-character limit. There is nothing to install and nothing to sign up for to use them. If you would like help turning what you find into a plan, we are happy to take a look.</p>
+      <div class="gsc-downloads">
+        <a href="/free-tools/search-console-regex-filters/#filters" class="btn btn--primary">Browse the filters</a>
+        <a href="/free-tools/search-console-regex-filters/filters.csv" class="btn btn--outline" download data-gsc-download="filters.csv">Download the CSV</a>
+        <a href="/free-tools/search-console-regex-filters/filters.md" class="btn btn--outline" download data-gsc-download="filters.md">Download as Markdown</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How to use -->
+  <section class="section section--alt" id="how-to-use">
+    <div class="container container--narrow">
+      <h2 class="mb-lg">How to use in 60 seconds</h2>
+      <ol class="gsc-steps">
+          <li>Open Google Search Console and choose your property.</li>
+          <li>Go to Performance, then Search results, and set your date range. Use Compare to see the previous period.</li>
+          <li>Click + New, choose Query, then Custom (regex).</li>
+          <li>Copy a regex from the library below and paste it in. Leave the option on &quot;Matches regex&quot;, unless the filter says &quot;Doesn&#x27;t match regex&quot;.</li>
+          <li>Click Apply. The Queries tab now shows only that group.</li>
+          <li>Sort by impressions to find queries you are shown for but rarely clicked, and check the position. Queries in positions 8 to 20 are often the quickest wins.</li>
+          <li>Repeat with the next filter, or export the table to a spreadsheet to compare periods.</li>
+      </ol>
+      <div class="gsc-note">
+        <p><strong>Notes:</strong> <code>(?i)</code> makes a filter case-insensitive. <code>(^|\s)</code> and <code>(\s|$)</code> act as word boundaries that work reliably in Search Console. For "new queries" and "striking distance" (positions 8 to 20) there is no regex: export the Queries tab for two periods and compare in a spreadsheet, or filter the Position column.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core filters -->
+  <section class="section" id="filters">
+    <div class="container container--narrow">
+      <div class="gsc-group-head">
+        <h2>Core filters (23)</h2>
+        <p>These work for any kind of site.</p>
+      </div>
+      <div class="gsc-list">
+        <article class="card gsc-card" aria-labelledby="f-questions">
+          <div class="gsc-card__head">
+            <h3 id="f-questions">Questions</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries phrased as a question, including anything ending in a question mark.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(who|what|why|how|is|are|can|does|do|should|which|where|when)(\s|$)|\?</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(who|what|why|how|is|are|can|does|do|should|which|where|when)(\s|$)|\?" data-filter-name="Questions" aria-label="Copy the Questions regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Group by topic and add a short, direct answer (H2 plus two or three sentences) on the page that already ranks.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-how-to">
+          <div class="gsc-card__head">
+            <h3 id="f-how-to">How-to</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Step-by-step and process questions.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)how\s+(to|do|does|can|should|would|much|many|long|often)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)how\s+(to|do|does|can|should|would|much|many|long|often)(\s|$)" data-filter-name="How-to" aria-label="Copy the How-to regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Check the ranking page has clear numbered steps; add a HowTo-style section if the steps are buried.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-comparisons-vs">
+          <div class="gsc-card__head">
+            <h3 id="f-comparisons-vs">Comparisons (vs)</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries comparing two products, services or brands.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(vs|vs\.|versus|compare|compared|comparing|comparisons?|difference\s+between)(\s|$|\?)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(vs|vs\.|versus|compare|compared|comparing|comparisons?|difference\s+between)(\s|$|\?)" data-filter-name="Comparisons (vs)" aria-label="Copy the Comparisons (vs) regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> If you rank 4 to 20, add a comparison table or section to the ranking page before creating a new one.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-alternatives">
+          <div class="gsc-card__head">
+            <h3 id="f-alternatives">Alternatives</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> People looking for options other than a named product or brand.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(alternatives?|competitors?|instead\s+of|replacements?|similar\s+to|sites?\s+like|apps?\s+like)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(alternatives?|competitors?|instead\s+of|replacements?|similar\s+to|sites?\s+like|apps?\s+like)(\s|$)" data-filter-name="Alternatives" aria-label="Copy the Alternatives regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> A focused alternatives page can work well; check no existing page already ranks for the same query first.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-reviews-legit-and-trust">
+          <div class="gsc-card__head">
+            <h3 id="f-reviews-legit-and-trust">Reviews, legit and trust</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Trust checks: reviews, &quot;is it legit&quot;, scam worries.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(reviews?|rated|ratings?|legit|legitimate|scam|scams|trustworthy|worth\s+it|complaints?)(\s|$|\?)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(reviews?|rated|ratings?|legit|legitimate|scam|scams|trustworthy|worth\s+it|complaints?)(\s|$|\?)" data-filter-name="Reviews, legit and trust" aria-label="Copy the Reviews, legit and trust regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Make sure a reviews or &quot;is it legit&quot; page exists and answers plainly; link it to your main conversion page.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-best-and-top">
+          <div class="gsc-card__head">
+            <h3 id="f-best-and-top">Best and top</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Shortlist queries where searchers want a recommendation.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(best|top|top\s+\d+|leading|recommended)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(best|top|top\s+\d+|leading|recommended)(\s|$)" data-filter-name="Best and top" aria-label="Copy the Best and top regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Use list formats with clear criteria; refresh pages in positions 4 to 20 rather than writing new ones.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-price-and-cost">
+          <div class="gsc-card__head">
+            <h3 id="f-price-and-cost">Price and cost</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries about what something costs.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(price|prices|pricing|cost|costs|how\s+much|cheap|cheapest|affordable|fees?)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(price|prices|pricing|cost|costs|how\s+much|cheap|cheapest|affordable|fees?)(\s|$)" data-filter-name="Price and cost" aria-label="Copy the Price and cost regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Show prices or price ranges on the ranking page; hidden pricing loses these clicks.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-free">
+          <div class="gsc-card__head">
+            <h3 id="f-free">Free</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Searchers looking for a free option or trial.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(free|no\s+cost|freemium|trial)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(free|no\s+cost|freemium|trial)(\s|$)" data-filter-name="Free" aria-label="Copy the Free regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> State clearly what is free and what is paid; mismatch here hurts conversion even when you rank.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-near-me">
+          <div class="gsc-card__head">
+            <h3 id="f-near-me">Near me</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Local-intent queries using &quot;near me&quot; and variants.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)near\s+(me|you)|nearby|close\s+to\s+me|around\s+me</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)near\s+(me|you)|nearby|close\s+to\s+me|around\s+me" data-filter-name="Near me" aria-label="Copy the Near me regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Check your Google Business Profile and local landing pages; add location and service-area detail.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-local-intent-city-names">
+          <div class="gsc-card__head">
+            <h3 id="f-local-intent-city-names">Local intent (city names)</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries naming a town or city, or ending in &quot;in &lt;place&gt;&quot;. Swap the city list for your own markets.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(in|near|around)\s+[a-z]+$|(^|\s)(london|manchester|birmingham|leeds|glasgow|liverpool|bristol|edinburgh|cardiff|belfast|nottingham|sheffield|newcastle|new york|los angeles|chicago|houston|phoenix|philadelphia|san antonio|san diego|dallas|austin|seattle|denver|boston|sydney|melbourne|brisbane|perth|adelaide|canberra|gold coast|hobart)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(in|near|around)\s+[a-z]+$|(^|\s)(london|manchester|birmingham|leeds|glasgow|liverpool|bristol|edinburgh|cardiff|belfast|nottingham|sheffield|newcastle|new york|los angeles|chicago|houston|phoenix|philadelphia|san antonio|san diego|dallas|austin|seattle|denver|boston|sydney|melbourne|brisbane|perth|adelaide|canberra|gold coast|hobart)(\s|$)" data-filter-name="Local intent (city names)" aria-label="Copy the Local intent (city names) regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Map each city to one local page; if two pages compete for the same city, strengthen the one Google ranks better.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-long-tail-5-words">
+          <div class="gsc-card__head">
+            <h3 id="f-long-tail-5-words">Long-tail (5+ words)</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries of five or more words, usually specific and lower competition.</p>
+          <div class="gsc-regex">
+            <pre><code>^\S+(\s+\S+){4,}$</code></pre>
+            <button type="button" class="gsc-copy" data-regex="^\S+(\s+\S+){4,}$" data-filter-name="Long-tail (5+ words)" aria-label="Copy the Long-tail (5+ words) regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Find high-impression, low-click long queries and answer them directly on the ranking page.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-very-long-tail-8-words">
+          <div class="gsc-card__head">
+            <h3 id="f-very-long-tail-8-words">Very long-tail (8+ words)</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries of eight or more words, often full questions.</p>
+          <div class="gsc-regex">
+            <pre><code>^\S+(\s+\S+){7,}$</code></pre>
+            <button type="button" class="gsc-copy" data-regex="^\S+(\s+\S+){7,}$" data-filter-name="Very long-tail (8+ words)" aria-label="Copy the Very long-tail (8+ words) regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Use the exact wording as an H2 and answer it in the first two sentences below it.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-year-modified">
+          <div class="gsc-card__head">
+            <h3 id="f-year-modified">Year-modified</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries that include a year, such as &quot;best ... 2026&quot;.</p>
+          <div class="gsc-regex">
+            <pre><code>(^|\s)20(2[4-9]|3[0-9])(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(^|\s)20(2[4-9]|3[0-9])(\s|$)" data-filter-name="Year-modified" aria-label="Copy the Year-modified regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Keep the year in titles and content current, and refresh these pages early each year.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-transactional">
+          <div class="gsc-card__head">
+            <h3 id="f-transactional">Transactional</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries showing intent to buy, book, hire or sign up.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(buy|order|purchase|book|booking|hire|quote|quotes|subscribe|sign\s+up|signup|join|discount|coupon|deal|deals|voucher)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(buy|order|purchase|book|booking|hire|quote|quotes|subscribe|sign\s+up|signup|join|discount|coupon|deal|deals|voucher)(\s|$)" data-filter-name="Transactional" aria-label="Copy the Transactional regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Prioritise these for conversion work: clear calls to action, fast pages, visible pricing.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-informational">
+          <div class="gsc-card__head">
+            <h3 id="f-informational">Informational</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Learning queries: definitions, guides, tips and examples.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(what\s+is|what\s+are|meaning|definition|guide|guides|tips|ideas|examples?|explained|tutorial)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(what\s+is|what\s+are|meaning|definition|guide|guides|tips|ideas|examples?|explained|tutorial)(\s|$)" data-filter-name="Informational" aria-label="Copy the Informational regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Good for guides that link on to commercial pages; judge them on assisted sign-ups, not direct sales.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-commercial-investigation">
+          <div class="gsc-card__head">
+            <h3 id="f-commercial-investigation">Commercial investigation</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries from people weighing options before choosing.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(best|top|reviews?|vs|versus|compare|alternatives?)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(best|top|reviews?|vs|versus|compare|alternatives?)(\s|$)" data-filter-name="Commercial investigation" aria-label="Copy the Commercial investigation regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> These convert better than pure informational queries; make sure comparison content is up to date.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-app-and-download">
+          <div class="gsc-card__head">
+            <h3 id="f-app-and-download">App and download</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries looking for a mobile app or download.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(app|apps|download|downloads|apk|ios|android)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(app|apps|download|downloads|apk|ios|android)(\s|$)" data-filter-name="App and download" aria-label="Copy the App and download regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> If you have an app page, check it is indexed; if you have no app, say so and point to the mobile site.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-login-and-account-navigational">
+          <div class="gsc-card__head">
+            <h3 id="f-login-and-account-navigational">Login and account (navigational)</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Existing users trying to reach a login or account page.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(login|log\s+in|signin|sign\s+in|account|my\s+account|dashboard|portal)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(login|log\s+in|signin|sign\s+in|account|my\s+account|dashboard|portal)(\s|$)" data-filter-name="Login and account (navigational)" aria-label="Copy the Login and account (navigational) regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Make sure the login page is easy to find; these clicks are rarely new customers, so separate them from growth reports.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-problems-and-troubleshooting">
+          <div class="gsc-card__head">
+            <h3 id="f-problems-and-troubleshooting">Problems and troubleshooting</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Support-style queries, including cancellations and refunds.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(problem|problems|issue|issues|not\s+working|error|fix|broken|troubleshoot|troubleshooting|cancel|cancellation|refund)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(problem|problems|issue|issues|not\s+working|error|fix|broken|troubleshoot|troubleshooting|cancel|cancellation|refund)(\s|$)" data-filter-name="Problems and troubleshooting" aria-label="Copy the Problems and troubleshooting regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Answer these in help or FAQ content; they show friction points worth fixing in the product or sign-up flow.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-brand-pattern-template-misspelling-friendly">
+          <div class="gsc-card__head">
+            <h3 id="f-brand-pattern-template-misspelling-friendly">Brand pattern template (misspelling-friendly)</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Template for your own brand, including spaced, hyphenated and common misspelt forms. Replace &quot;your brand&quot; with yours.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)your\s*brand|yourbrand|your-brand|yor\s*brand|your\s*brnad|yourbrand\.com</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)your\s*brand|yourbrand|your-brand|yor\s*brand|your\s*brnad|yourbrand\.com" data-filter-name="Brand pattern template (misspelling-friendly)" aria-label="Copy the Brand pattern template (misspelling-friendly) regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Track branded demand separately; a drop in branded impressions at a stable position usually means lower demand, not a ranking loss.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-non-brand-exclude-brand">
+          <div class="gsc-card__head">
+            <h3 id="f-non-brand-exclude-brand">Non-brand (exclude brand)</h3>
+            <span class="gsc-option gsc-option--exclude">Doesn&#x27;t match regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Everything except your brand queries. Use &quot;Custom (regex)&quot; and choose &quot;Doesn&#x27;t match regex&quot;.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)your\s*brand|yourbrand|your-brand|yor\s*brand|your\s*brnad|yourbrand\.com</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)your\s*brand|yourbrand|your-brand|yor\s*brand|your\s*brnad|yourbrand\.com" data-filter-name="Non-brand (exclude brand)" aria-label="Copy the Non-brand (exclude brand) regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> This is the cleanest view of growth from new audiences; compare it with the prior period.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-contact-and-opening-hours">
+          <div class="gsc-card__head">
+            <h3 id="f-contact-and-opening-hours">Contact and opening hours</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> People looking for contact details, hours or directions.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(contact|phone\s+number|telephone|email|opening\s+hours|hours|open\s+now|address|directions)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(contact|phone\s+number|telephone|email|opening\s+hours|hours|open\s+now|address|directions)(\s|$)" data-filter-name="Contact and opening hours" aria-label="Copy the Contact and opening hours regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Check contact details and hours are visible and in structured data; consider whether these visitors need a faster route to contact you.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-jobs-and-careers">
+          <div class="gsc-card__head">
+            <h3 id="f-jobs-and-careers">Jobs and careers</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Job-seeker queries that can inflate impressions on business sites.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(jobs?|careers?|vacanc(y|ies)|hiring|salary|recruitment)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(jobs?|careers?|vacanc(y|ies)|hiring|salary|recruitment)(\s|$)" data-filter-name="Jobs and careers" aria-label="Copy the Jobs and careers regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Exclude these from SEO performance reports unless recruitment is a goal.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Optional pack -->
+  <section class="section section--alt" id="dating-local-services">
+    <div class="container container--narrow">
+      <div class="gsc-group-head">
+        <h2>Dating and local services pack (5, optional)</h2>
+        <p>Extra filters for dating sites and local service businesses.</p>
+      </div>
+      <div class="gsc-list">
+        <article class="card gsc-card" aria-labelledby="f-dating-intent">
+          <div class="gsc-card__head">
+            <h3 id="f-dating-intent">Dating intent</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Dating and singles queries.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(dating|singles?|meet\s+singles|dating\s+(site|sites|app|apps))(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(dating|singles?|meet\s+singles|dating\s+(site|sites|app|apps))(\s|$)" data-filter-name="Dating intent" aria-label="Copy the Dating intent regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Split by niche words (age, interest, location) to find gaps for guides or local pages.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-age-based-dating">
+          <div class="gsc-card__head">
+            <h3 id="f-age-based-dating">Age-based dating</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Queries mentioning an age group, such as over 50s or senior.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)over\s?(40|50|60|70)s?|(^|\s)(older|mature|senior|seniors)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)over\s?(40|50|60|70)s?|(^|\s)(older|mature|senior|seniors)(\s|$)" data-filter-name="Age-based dating" aria-label="Copy the Age-based dating regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Check the page that ranks matches the age group in the query; mismatched age wording lowers click-through.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-local-services">
+          <div class="gsc-card__head">
+            <h3 id="f-local-services">Local services</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Common local service trades.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(plumber|plumbing|electrician|locksmith|builder|roofer|cleaner|cleaning|gardener|painter|decorator|removal|removals|boiler|heating|pest\s+control)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(plumber|plumbing|electrician|locksmith|builder|roofer|cleaner|cleaning|gardener|painter|decorator|removal|removals|boiler|heating|pest\s+control)(\s|$)" data-filter-name="Local services" aria-label="Copy the Local services regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Pair with the Near me and Local intent filters to find service-plus-city gaps.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-emergency-and-same-day">
+          <div class="gsc-card__head">
+            <h3 id="f-emergency-and-same-day">Emergency and same day</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Urgent local-service queries.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(emergency|urgent|24\s?hour|24/7|same\s+day|today|tonight)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(emergency|urgent|24\s?hour|24/7|same\s+day|today|tonight)(\s|$)" data-filter-name="Emergency and same day" aria-label="Copy the Emergency and same day regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Make phone numbers and availability prominent on the pages that rank for these.</p>
+        </article>
+        <article class="card gsc-card" aria-labelledby="f-quotes-and-estimates">
+          <div class="gsc-card__head">
+            <h3 id="f-quotes-and-estimates">Quotes and estimates</h3>
+            <span class="gsc-option">Matches regex</span>
+          </div>
+          <p class="gsc-finds"><strong>What it finds:</strong> Searchers asking for a price quote.</p>
+          <div class="gsc-regex">
+            <pre><code>(?i)(^|\s)(quote|quotes|estimate|estimates|free\s+quote)(\s|$)</code></pre>
+            <button type="button" class="gsc-copy" data-regex="(?i)(^|\s)(quote|quotes|estimate|estimates|free\s+quote)(\s|$)" data-filter-name="Quotes and estimates" aria-label="Copy the Quotes and estimates regex">Copy</button>
+          </div>
+          <p class="gsc-do"><strong>What to do with the results:</strong> Put a simple quote form or call button high on the ranking page.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Want a second pair of eyes on your Search Console data?</h2>
+      <p><a href="/contact/" data-cta="contact" data-cta-position="gsc-filters">Contact Alamex</a> and we will review your query segments with you.</p>
+      <a href="/contact/" class="btn btn--white btn--lg" data-cta="contact" data-cta-position="gsc-filters">Get in Touch</a>
+      <p style="margin-top: var(--space-lg); margin-bottom: 0;"><a href="/seo-services/" style="color: #fff; text-decoration: underline;">See our SEO/AEO services</a></p>
+    </div>
+  </section>
+
+  <div class="gsc-toast" id="gsc-toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="/" class="logo" style="color: #fff;">Alamex<span>.</span></a>
+          <p>Website design, SEO, Google Ads and AI consulting agency based in Bath, UK. Fast websites and search marketing for businesses in the UK and South Africa.</p>
+        </div>
+        <div>
+          <h3 class="footer__heading">Services</h3>
+          <ul class="footer__links">
+            <li><a href="/website-design/">Website Design</a></li>
+            <li><a href="/seo-services/">SEO/AEO</a></li>
+            <li><a href="/google-ads/">Google Ads</a></li>
+            <li><a href="/use-ai-in-my-business/">AI for Business</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Company</h3>
+          <ul class="footer__links">
+            <li><a href="/about/">About Us</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="/apps-by-alamex/">Apps by Alamex</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/free-tools/search-console-regex-filters/">Free GSC filters</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Contact</h3>
+          <ul class="footer__links">
+            <li><a href="mailto:hello@alamex.com">hello@alamex.com</a></li>
+            <li>11 Laura Place</li>
+            <li>Bath, BA2 4BL</li>
+            <li>United Kingdom</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">Alamex Digital is a trading name of Alamex Ltd, a company registered in England and Wales, company number 06332689. Registered office: 11 Laura Place, Bath, BA2 4BL.</div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Alamex Digital. All rights reserved.</span>
+        <span>
+          <a href="/privacy/">Privacy Policy</a> &nbsp;·&nbsp;
+          <a href="/terms/">Terms of Service</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js?v=20261210c" defer></script>
+  <script src="/js/gsc-filters.js?v=20261210e" defer></script>
+</body>
+</html>

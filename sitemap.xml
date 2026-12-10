@@ -109,4 +109,10 @@
     <priority>0.7</priority>
   </url>
   <url><loc>https://alamex.com/hacked-x/</loc></url>
+  <url>
+    <loc>https://alamex.com/free-tools/search-console-regex-filters/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
