@@ -1,0 +1,29 @@
+/* Blog styles. Builds on style.css design tokens. */
+.post-meta { color: #94a3b8; font-size: 0.9rem; margin-top: var(--space-md); }
+.post-meta span + span::before { content: "\00b7"; margin: 0 0.5rem; }
+.post-body h2 { margin: var(--space-3xl) 0 var(--space-md); }
+.post-body h2:first-child { margin-top: 0; }
+.post-body h3 { margin: var(--space-xl) 0 var(--space-sm); }
+.post-body p, .post-body li { font-size: 1.05rem; }
+.post-body ul, .post-body ol { margin: 0 0 var(--space-lg) 1.25rem; color: var(--text-light); }
+.post-body li { margin-bottom: var(--space-sm); }
+.post-figure { margin: var(--space-xl) 0; }
+.post-figure img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; }
+.post-figure--phone img { max-width: 300px; margin: 0 auto; }
+.post-figure figcaption { font-size: 0.9rem; color: var(--text-light); margin-top: var(--space-sm); text-align: center; }
+.post-note { background: var(--off-white); border-left: 4px solid var(--accent); padding: var(--space-lg); border-radius: 0 8px 8px 0; margin: var(--space-xl) 0; }
+.post-note p { margin: 0; font-size: 1rem; }
+.timeline { list-style: none; margin: 0 0 var(--space-lg); padding: 0; border-left: 2px solid var(--border); }
+.timeline li { position: relative; padding: 0 0 var(--space-lg) var(--space-xl); margin: 0; }
+.timeline li::before { content: ""; position: absolute; left: -7px; top: 0.55rem; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.timeline strong { color: var(--navy); }
+.post-stats { margin: var(--space-xl) 0; display: flex; flex-wrap: wrap; justify-content: center; }
+.post-stats > div { flex: 0 1 30%; }
+.post-stats .stat__number { font-size: 1.75rem; white-space: nowrap; }
+@media (max-width: 640px) { .post-stats > div { flex: 0 1 44%; } .post-stats .stat__number { font-size: 1.5rem; } }
+.post-list-card { display: block; color: inherit; }
+.post-list-card:hover { color: inherit; }
+.post-list-card .post-tag { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); margin-bottom: var(--space-sm); }
+.post-list-card h2 { font-size: 1.4rem; margin-bottom: var(--space-sm); }
+.post-list-card .post-more { color: var(--accent); font-weight: 600; margin-top: var(--space-md); display: inline-block; }
+@media (max-width: 640px) { .post-body h2 { margin-top: var(--space-2xl); } }
