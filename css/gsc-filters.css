@@ -1,0 +1,45 @@
+/* Free Search Console regex filter library. Builds on style.css design tokens. */
+.gsc-intro p { font-size: 1.05rem; }
+.gsc-downloads { display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl); }
+
+.gsc-steps { margin: 0 0 var(--space-xl) 1.4rem; color: var(--text-light); }
+.gsc-steps li { margin-bottom: var(--space-sm); padding-left: var(--space-xs); font-size: 1.05rem; }
+.gsc-steps li::marker { color: var(--accent); font-weight: 700; }
+
+.gsc-note { background: var(--white); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: var(--space-lg); }
+.gsc-note p { margin: 0; font-size: 0.98rem; }
+.gsc-note code, .gsc-intro code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.9em; background: var(--off-white); border: 1px solid var(--border); border-radius: 4px; padding: 0.05em 0.35em; color: var(--navy); }
+
+.gsc-group-head { margin-bottom: var(--space-xl); }
+.gsc-group-head h2 { margin-bottom: var(--space-xs); }
+.gsc-group-head p { margin: 0; }
+
+.gsc-list { display: grid; gap: var(--space-lg); }
+.gsc-card { padding: var(--space-xl); }
+.gsc-card__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-md); }
+.gsc-card__head h3 { margin: 0; font-size: 1.2rem; }
+.gsc-option { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 999px; padding: 0.2rem 0.7rem; white-space: nowrap; }
+.gsc-option--exclude { color: #9a3412; background: #fff7ed; border-color: #fed7aa; }
+.gsc-finds, .gsc-do { margin-bottom: var(--space-md); }
+.gsc-do { margin-bottom: 0; margin-top: var(--space-md); }
+.gsc-card strong { color: var(--navy); }
+
+.gsc-regex { display: flex; align-items: stretch; gap: var(--space-sm); }
+.gsc-regex pre { flex: 1 1 auto; min-width: 0; margin: 0; background: var(--navy); color: #e2e8f0; border-radius: 6px; padding: 0.75rem 1rem; overflow-x: auto; white-space: pre-wrap; overflow-wrap: anywhere; -webkit-overflow-scrolling: touch; }
+.gsc-regex code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.88rem; line-height: 1.5; }
+.gsc-copy { flex: 0 0 auto; min-width: 5rem; padding: 0.6rem 1rem; font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--white); background: var(--accent); border: 1.5px solid var(--accent); border-radius: 6px; cursor: pointer; transition: background var(--transition), border-color var(--transition); }
+.gsc-copy:hover { background: #1d4ed8; border-color: #1d4ed8; }
+.gsc-copy:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+.gsc-copy.is-copied { background: #15803d; border-color: #15803d; }
+
+.cta-banner .gsc-cta-link, .cta-banner p a { color: #fff; text-decoration: underline; }
+
+.gsc-toast { position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, 1rem); background: var(--navy); color: #fff; padding: 0.6rem 1.1rem; border-radius: 6px; font-size: 0.9rem; opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s; z-index: 50; box-shadow: 0 4px 16px rgba(0,0,0,0.2); }
+.gsc-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
+@media (max-width: 640px) {
+  .gsc-card { padding: var(--space-lg); }
+  .gsc-regex { flex-direction: column; }
+  .gsc-copy { align-self: flex-end; }
+  .gsc-downloads .btn { width: 100%; text-align: center; }
+}
