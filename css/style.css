@@ -746,7 +746,7 @@ p:last-child { margin-bottom: 0; }
   text-decoration: none;
   box-shadow: 0 4px 16px rgba(15, 27, 45, 0.3);
   transition: opacity 0.3s ease, transform 0.3s ease, box-shadow var(--transition);
-  border: 2px solid transparent;
+  border: 1px solid rgba(255, 255, 255, 0.35);
   opacity: 0;
   pointer-events: none;
   transform: translateY(20px);
@@ -799,22 +799,18 @@ p:last-child { margin-bottom: 0; }
 }
 
 @media (max-width: 480px) {
-  /* On very small screens, show compact icon-only button */
+  /* On very small screens, show compact pill with shorter text */
   .chatgpt-float {
-    padding: 10px;
-    border-radius: 50%;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    gap: 6px;
     bottom: 12px;
     right: 12px;
-    box-shadow: 0 3px 12px rgba(15, 27, 45, 0.25);
-  }
-  
-  .chatgpt-float__text {
-    display: none;
   }
   
   .chatgpt-float__icon {
-    width: 20px;
-    height: 20px;
+    width: 16px;
+    height: 16px;
   }
 }
 
