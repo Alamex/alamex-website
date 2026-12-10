@@ -284,31 +284,7 @@ Notes: `(?i)` makes a filter case-insensitive. `(^|\s)` and `(\s|$)` act as word
 
 - What to do with the results: Exclude these from SEO performance reports unless recruitment is a goal.
 
-## Dating and local services (optional)
-
-### Dating intent
-
-- What it finds: Dating and singles queries.
-- Search Console option: Matches regex
-- Regex:
-
-```
-(?i)(^|\s)(dating|singles?|meet\s+singles|dating\s+(site|sites|app|apps))(\s|$)
-```
-
-- What to do with the results: Split by niche words (age, interest, location) to find gaps for guides or local pages.
-
-### Age-based dating
-
-- What it finds: Queries mentioning an age group, such as over 50s or senior.
-- Search Console option: Matches regex
-- Regex:
-
-```
-(?i)over\s?(40|50|60|70)s?|(^|\s)(older|mature|senior|seniors)(\s|$)
-```
-
-- What to do with the results: Check the page that ranks matches the age group in the query; mismatched age wording lowers click-through.
+## Local services (optional)
 
 ### Local services
 
