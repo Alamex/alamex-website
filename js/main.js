@@ -156,3 +156,83 @@
     new IntersectionObserver(function (e) { endSeen[i] = e[0].isIntersecting; update(); }).observe(el);
   });
 })();
+
+// --- Floating ChatGPT Button (all pages) ---
+// Shows after scrolling past hero, hides when footer/CTAs/forms are visible
+(function () {
+  'use strict';
+  
+  // Find hero/page-header to track scroll position
+  var top = document.querySelector('.hero, .page-header');
+  if (!top || !('IntersectionObserver' in window)) return;
+  
+  // Create the floating button
+  var floatBtn = document.createElement('a');
+  floatBtn.href = 'https://chatgpt.com/b/alamex-com';
+  floatBtn.target = '_blank';
+  floatBtn.rel = 'noopener noreferrer';
+  floatBtn.className = 'chatgpt-float';
+  floatBtn.setAttribute('aria-label', 'Chat with Alamex on ChatGPT');
+  
+  // OpenAI logo icon (ChatGPT wordmark/icon in white for dark button)
+  floatBtn.innerHTML = 
+    '<span class="chatgpt-float__icon">' +
+      '<svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">' +
+        '<path d="M22.282 9.821a5.985 5.985 0 0 0-.516-4.91 6.046 6.046 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a5.985 5.985 0 0 0-3.998 2.9 6.046 6.046 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.051 6.051 0 0 0 6.515 2.9A5.985 5.985 0 0 0 13.26 24a6.056 6.056 0 0 0 5.772-4.206 5.99 5.99 0 0 0 3.997-2.9 6.056 6.056 0 0 0-.747-7.073zM13.26 22.43a4.476 4.476 0 0 1-2.876-1.04l.141-.081 4.779-2.758a.795.795 0 0 0 .392-.681v-6.737l2.02 1.168a.071.071 0 0 1 .038.052v5.583a4.504 4.504 0 0 1-4.494 4.494zM3.6 18.304a4.47 4.47 0 0 1-.535-3.014l.142.085 4.783 2.759a.771.771 0 0 0 .78 0l5.843-3.369v2.332a.08.08 0 0 1-.033.062L9.74 19.95a4.5 4.5 0 0 1-6.14-1.646zM2.34 7.896a4.485 4.485 0 0 1 2.366-1.973V11.6a.766.766 0 0 0 .388.676l5.815 3.355-2.02 1.168a.076.076 0 0 1-.071 0l-4.83-2.786A4.504 4.504 0 0 1 2.34 7.872zm16.597 3.855l-5.833-3.387L15.119 7.2a.076.076 0 0 1 .071 0l4.83 2.791a4.494 4.494 0 0 1-.676 8.105v-5.678a.79.79 0 0 0-.407-.667zm2.01-3.023l-.141-.085-4.774-2.782a.776.776 0 0 0-.785 0L9.409 9.23V6.897a.066.066 0 0 1 .028-.061l4.83-2.787a4.5 4.5 0 0 1 6.68 4.66zm-12.64 4.135l-2.02-1.164a.08.08 0 0 1-.038-.057V6.075a4.5 4.5 0 0 1 7.375-3.453l-.142.08-4.778 2.758a.795.795 0 0 0-.393.681zm1.097-2.365l2.602-1.5 2.607 1.5v2.999l-2.597 1.5-2.607-1.5z"/>' +
+      '</svg>' +
+    '</span>' +
+    '<span class="chatgpt-float__text">Ask our AI assistant</span>';
+  
+  document.body.appendChild(floatBtn);
+  
+  // Visibility control: show only after scrolling past hero, hide near footer/CTAs/forms
+  var state = { atTop: true };
+  var obstructions = Array.prototype.slice.call(
+    document.querySelectorAll('.cta-banner, .footer, form')
+  );
+  var obstructionSeen = obstructions.map(function () { return false; });
+  
+  function updateVisibility() {
+    var isObstructed = obstructionSeen.some(function (v) { return v; });
+    var shouldShow = !state.atTop && !isObstructed;
+    floatBtn.classList.toggle('chatgpt-float--show', shouldShow);
+    
+    // Adjust position if sticky CTA bar is visible (mobile only)
+    var stickyBar = document.querySelector('.sticky-cta--show');
+    floatBtn.classList.toggle('chatgpt-float--above-sticky', !!stickyBar);
+  }
+  
+  // Watch hero/page-header scroll position
+  new IntersectionObserver(function (e) {
+    state.atTop = e[0].isIntersecting;
+    updateVisibility();
+  }, { threshold: 0.1 }).observe(top);
+  
+  // Watch footer, CTAs, and forms (hide button when they enter lower portion of viewport)
+  obstructions.forEach(function (el, i) {
+    new IntersectionObserver(function (e) {
+      obstructionSeen[i] = e[0].isIntersecting;
+      updateVisibility();
+    }, { rootMargin: '0px 0px -150px 0px' }).observe(el);
+  });
+  
+  // Watch for sticky CTA bar visibility changes
+  setTimeout(function() {
+    var stickyBar = document.querySelector('.sticky-cta');
+    if (stickyBar && 'MutationObserver' in window) {
+      new MutationObserver(function() {
+        updateVisibility();
+      }).observe(stickyBar, { attributes: true, attributeFilter: ['class'] });
+    }
+  }, 200);
+  
+  // GA4 tracking for floating button
+  floatBtn.addEventListener('click', function () {
+    if (typeof gtag === 'function') {
+      gtag('event', 'chatgpt_agent_click', {
+        button_location: 'floating',
+        page_path: window.location.pathname
+      });
+    }
+  });
+})();
