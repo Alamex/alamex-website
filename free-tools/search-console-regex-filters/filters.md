@@ -1,6 +1,6 @@
 # Search Console regex filter library
 
-Paste any regex below into Google Search Console: Performance > Search results > + New > Query > Custom (regex). Pick "Matches regex" unless the table says "Doesn't match regex".
+Paste any regex below into Google Search Console: Performance > Search results > Add filter > Query > Custom (regex). Pick "Matches regex" unless the table says "Doesn't match regex".
 
 Every regex below was sent once to the Search Console API as a query regex filter and accepted (RE2 syntax). Search Console limits a custom regex to 4,096 characters; the longest here is 352.
 
