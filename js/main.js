@@ -203,13 +203,14 @@
     updateVisibility();
   }, { threshold: 0.1 }).observe(top);
   
-  // Watch footer, CTAs, and forms
+  // Watch footer, CTAs, and forms (hide button when they enter lower portion of viewport)
   obstructions.forEach(function (el, i) {
     new IntersectionObserver(function (e) {
       obstructionSeen[i] = e[0].isIntersecting;
       updateVisibility();
-    }, { rootMargin: '100px 0px' }).observe(el);
+    }, { rootMargin: '0px 0px -150px 0px' }).observe(el);
   });
+  
   
   // GA4 tracking for floating button
   floatBtn.addEventListener('click', function () {

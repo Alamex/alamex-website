@@ -897,11 +897,4 @@ p:last-child { margin-bottom: 0; }
       right: calc(12px + env(safe-area-inset-right));
     }
   }
-  
-  /* Adjust when sticky CTA bar is present - hide floating button on small screens with sticky bar */
-  @media (max-width: 640px) {
-    body.has-sticky-cta .chatgpt-float {
-      display: none;
-    }
-  }
 }
