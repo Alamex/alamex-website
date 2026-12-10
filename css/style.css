@@ -884,6 +884,13 @@ p:last-child { margin-bottom: 0; }
   }
 }
 
+/* Position above sticky CTA bar when it's visible (mobile) */
+@media (max-width: 640px) {
+  .chatgpt-float--above-sticky {
+    bottom: calc(56px + 20px + 24px); /* bar content + padding + gap */
+  }
+}
+
 /* Safe area adjustments for devices with notches/bottom bars */
 @supports (padding-bottom: env(safe-area-inset-bottom)) {
   .chatgpt-float {
@@ -895,6 +902,13 @@ p:last-child { margin-bottom: 0; }
     .chatgpt-float {
       bottom: calc(12px + env(safe-area-inset-bottom));
       right: calc(12px + env(safe-area-inset-right));
+    }
+  }
+  
+  /* Adjust for sticky bar + safe area */
+  @media (max-width: 640px) {
+    .chatgpt-float--above-sticky {
+      bottom: calc(56px + 20px + 24px + env(safe-area-inset-bottom));
     }
   }
 }

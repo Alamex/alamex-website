@@ -194,7 +194,12 @@
   
   function updateVisibility() {
     var isObstructed = obstructionSeen.some(function (v) { return v; });
-    floatBtn.classList.toggle('chatgpt-float--show', !state.atTop && !isObstructed);
+    var shouldShow = !state.atTop && !isObstructed;
+    floatBtn.classList.toggle('chatgpt-float--show', shouldShow);
+    
+    // Adjust position if sticky CTA bar is visible (mobile only)
+    var stickyBar = document.querySelector('.sticky-cta--show');
+    floatBtn.classList.toggle('chatgpt-float--above-sticky', !!stickyBar);
   }
   
   // Watch hero/page-header scroll position
@@ -211,6 +216,15 @@
     }, { rootMargin: '0px 0px -150px 0px' }).observe(el);
   });
   
+  // Watch for sticky CTA bar visibility changes
+  setTimeout(function() {
+    var stickyBar = document.querySelector('.sticky-cta');
+    if (stickyBar && 'MutationObserver' in window) {
+      new MutationObserver(function() {
+        updateVisibility();
+      }).observe(stickyBar, { attributes: true, attributeFilter: ['class'] });
+    }
+  }, 200);
   
   // GA4 tracking for floating button
   floatBtn.addEventListener('click', function () {
