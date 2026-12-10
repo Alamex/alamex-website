@@ -805,8 +805,17 @@ p:last-child { margin-bottom: 0; }
   font-weight: 500;
   text-decoration: none;
   box-shadow: 0 4px 16px rgba(15, 27, 45, 0.3);
-  transition: all var(--transition);
+  transition: opacity 0.3s ease, transform 0.3s ease, box-shadow var(--transition);
   border: 2px solid transparent;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+}
+
+.chatgpt-float--show {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
 .chatgpt-float:hover {
@@ -836,10 +845,16 @@ p:last-child { margin-bottom: 0; }
 /* Responsive adjustments for floating button */
 @media (max-width: 768px) {
   .chatgpt-float {
-    bottom: 16px;
-    right: 16px;
-    padding: 10px 16px;
-    font-size: 0.9rem;
+    bottom: 12px;
+    right: 12px;
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    gap: 8px;
+  }
+  
+  .chatgpt-float__icon {
+    width: 18px;
+    height: 18px;
   }
   
   .chatgpt-cta {
@@ -850,12 +865,13 @@ p:last-child { margin-bottom: 0; }
 }
 
 @media (max-width: 480px) {
-  /* On very small screens, show just the icon for the floating button */
+  /* On very small screens, show compact icon-only button */
   .chatgpt-float {
-    padding: 12px;
+    padding: 10px;
     border-radius: 50%;
-    bottom: 16px;
-    right: 16px;
+    bottom: 12px;
+    right: 12px;
+    box-shadow: 0 3px 12px rgba(15, 27, 45, 0.25);
   }
   
   .chatgpt-float__text {
@@ -863,8 +879,8 @@ p:last-child { margin-bottom: 0; }
   }
   
   .chatgpt-float__icon {
-    width: 24px;
-    height: 24px;
+    width: 20px;
+    height: 20px;
   }
 }
 
@@ -872,18 +888,20 @@ p:last-child { margin-bottom: 0; }
 @supports (padding-bottom: env(safe-area-inset-bottom)) {
   .chatgpt-float {
     bottom: calc(24px + env(safe-area-inset-bottom));
+    right: calc(24px + env(safe-area-inset-right));
   }
   
   @media (max-width: 768px) {
     .chatgpt-float {
-      bottom: calc(16px + env(safe-area-inset-bottom));
+      bottom: calc(12px + env(safe-area-inset-bottom));
+      right: calc(12px + env(safe-area-inset-right));
     }
   }
   
-  /* Adjust when sticky CTA bar is present */
+  /* Adjust when sticky CTA bar is present - hide floating button on small screens with sticky bar */
   @media (max-width: 640px) {
     body.has-sticky-cta .chatgpt-float {
-      bottom: calc(76px + 16px + env(safe-area-inset-bottom));
+      display: none;
     }
   }
 }

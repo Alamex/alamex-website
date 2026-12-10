@@ -158,8 +158,13 @@
 })();
 
 // --- Floating ChatGPT Button (all pages) ---
+// Shows after scrolling past hero, hides when footer/CTAs/forms are visible
 (function () {
   'use strict';
+  
+  // Find hero/page-header to track scroll position
+  var top = document.querySelector('.hero, .page-header');
+  if (!top || !('IntersectionObserver' in window)) return;
   
   // Create the floating button
   var floatBtn = document.createElement('a');
@@ -179,6 +184,32 @@
     '<span class="chatgpt-float__text">Ask our AI assistant</span>';
   
   document.body.appendChild(floatBtn);
+  
+  // Visibility control: show only after scrolling past hero, hide near footer/CTAs/forms
+  var state = { atTop: true };
+  var obstructions = Array.prototype.slice.call(
+    document.querySelectorAll('.cta-banner, .footer, form')
+  );
+  var obstructionSeen = obstructions.map(function () { return false; });
+  
+  function updateVisibility() {
+    var isObstructed = obstructionSeen.some(function (v) { return v; });
+    floatBtn.classList.toggle('chatgpt-float--show', !state.atTop && !isObstructed);
+  }
+  
+  // Watch hero/page-header scroll position
+  new IntersectionObserver(function (e) {
+    state.atTop = e[0].isIntersecting;
+    updateVisibility();
+  }, { threshold: 0.1 }).observe(top);
+  
+  // Watch footer, CTAs, and forms
+  obstructions.forEach(function (el, i) {
+    new IntersectionObserver(function (e) {
+      obstructionSeen[i] = e[0].isIntersecting;
+      updateVisibility();
+    }, { rootMargin: '100px 0px' }).observe(el);
+  });
   
   // GA4 tracking for floating button
   floatBtn.addEventListener('click', function () {
