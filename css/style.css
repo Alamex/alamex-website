@@ -719,6 +719,10 @@ p:last-child { margin-bottom: 0; }
   }
   .sticky-cta--show { transform: translateY(0); }
   .sticky-cta .btn { display: block; width: 100%; text-align: center; }
+  /* Add padding to body to prevent sticky bar from covering content */
+  body.has-sticky-cta {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
   body.has-sticky-cta .footer { padding-bottom: calc(var(--space-xl) + 76px + env(safe-area-inset-bottom)); }
 }
 
