@@ -185,8 +185,7 @@
   
   document.body.appendChild(floatBtn);
   
-  // Visibility control: show only after scrolling past hero, hide near footer/CTAs/forms
-  var state = { atTop: true };
+  // Visibility control: show from page load, hide near footer/CTAs/forms
   var obstructions = Array.prototype.slice.call(
     document.querySelectorAll('.cta-banner, .footer, form')
   );
@@ -194,7 +193,7 @@
   
   function updateVisibility() {
     var isObstructed = obstructionSeen.some(function (v) { return v; });
-    var shouldShow = !state.atTop && !isObstructed;
+    var shouldShow = !isObstructed;
     floatBtn.classList.toggle('chatgpt-float--show', shouldShow);
     
     // Adjust position if sticky CTA bar is visible (mobile only)
@@ -202,11 +201,8 @@
     floatBtn.classList.toggle('chatgpt-float--above-sticky', !!stickyBar);
   }
   
-  // Watch hero/page-header scroll position
-  new IntersectionObserver(function (e) {
-    state.atTop = e[0].isIntersecting;
-    updateVisibility();
-  }, { threshold: 0.1 }).observe(top);
+  // Show button immediately on page load
+  updateVisibility();
   
   // Watch footer, CTAs, and forms (hide button when they enter lower portion of viewport)
   obstructions.forEach(function (el, i) {
