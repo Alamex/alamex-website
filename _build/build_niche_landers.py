@@ -17,7 +17,7 @@ CASE_STUDY = ("A UK services business came to us with a Search account that look
               "them when something needed a decision.")
 
 PACKS = [
-    ("Starter", "&pound;750", "&pound;750 / month", "up to &pound;1.5k a month",
+    ("Starter", "&pound;950", "&pound;950 / month", "up to &pound;1.5k a month",
      "One campaign type, built properly. The right fit if you are starting from nothing or your current account is a mess."),
     ("Growth", "&pound;1,250", "&pound;1,250 / month", "&pound;1.5k to &pound;5k a month",
      "More campaigns, more search terms to keep on top of, and tighter budget pacing across them."),
@@ -27,7 +27,7 @@ PACKS = [
 
 PROCESS = [
     ("1. Get in touch", "A free half-hour call on your account, your market and the jobs you actually want. You get the plan whether or not you go ahead, and we will tell you if paid search is the wrong tool for you."),
-    ("2. Start Starter", "If it makes sense, you pay &pound;750 setup plus the first &pound;750 month. No proposal ping-pong, no three-week sales process."),
+    ("2. Start Starter", "If it makes sense, you pay &pound;950 setup plus the first &pound;950 month. No proposal ping-pong, no three-week sales process."),
     ("3. Live in about 7 to 10 days", "A short kickoff checklist from us (access, conversion tracking, service areas, the jobs you want and the ones you do not), then we build the campaigns, set the negatives and turn it on."),
     ("4. Weekly written update", "Every week you get a plain-English update: what happened, what we changed, what we are doing next. A human steps in when something breaks."),
 ]
@@ -38,7 +38,7 @@ FAQS = [
     ("Is my Google spend included?",
      "No. You pay Google directly with your own card, so the ad budget is yours and stays visible to you. Alamex bills the setup fee and the monthly management fee only."),
     ("Do I pay VAT on top?",
-     "Yes. Prices on this page are ex-VAT: Alamex Ltd is VAT registered, so VAT at the prevailing UK rate is added at checkout, and Starter is &pound;750 setup plus VAT and &pound;750 a month plus VAT. If you are VAT registered yourself you reclaim it in the normal way. Your Google ad spend is billed to you by Google, not by us."),
+     "Yes. Prices on this page are ex-VAT: Alamex Ltd is VAT registered, so VAT at the prevailing UK rate is added at checkout, and Starter is &pound;950 setup plus VAT and &pound;950 a month plus VAT. If you are VAT registered yourself you reclaim it in the normal way. Your Google ad spend is billed to you by Google, not by us."),
     ("What is the difference between Starter and Growth?",
      "Scope and attention. Starter is one campaign type built and managed properly, for accounts spending up to about &pound;1.5k a month. Growth covers a wider account with more campaigns and more search term work, for roughly &pound;1.5k to &pound;5k a month of spend."),
     ("What do you mean by AI-written updates?",
@@ -72,8 +72,8 @@ NICHES = [
   "slug": "heating-engineers",
   "title": "Google Ads for Heating Engineers: Install Leads | Alamex",
   "og_title": "Google Ads for Heating Engineers | Alamex",
-  "desc": "Google Ads management for heating engineers who want boiler and heat pump installations, not &pound;90 callouts. Packs from &pound;750 setup and &pound;750 a month.",
-  "desc_plain": "Google Ads management for heating engineers who want boiler and heat pump installations, not GBP 90 callouts. Packs from GBP 750 setup and GBP 750 a month.",
+  "desc": "Google Ads management for heating engineers who want boiler and heat pump installations, not &pound;90 callouts. Packs from &pound;950 setup and &pound;950 a month.",
+  "desc_plain": "Google Ads management for heating engineers who want boiler and heat pump installations, not GBP 90 callouts. Packs from GBP 950 setup and GBP 950 a month.",
   "h1": "Google Ads for heating engineers",
   "lede": "Campaigns built for boiler and heat pump installations from homeowners who are ready to replace a system, not for emergency callouts at ninety pounds a time.",
   "service_name": "Google Ads Management for Heating Engineers",
@@ -94,8 +94,8 @@ NICHES = [
   "slug": "builders",
   "title": "Google Ads for Builders: Extension &amp; Loft Leads | Alamex",
   "og_title": "Google Ads for Builders | Alamex",
-  "desc": "Google Ads management for builders chasing extension and loft conversion work. Campaigns aimed at homeowners with a budget. From &pound;750 setup and &pound;750 a month.",
-  "desc_plain": "Google Ads management for builders chasing extension and loft conversion work. Campaigns aimed at homeowners with a budget. From GBP 750 setup and GBP 750 a month.",
+  "desc": "Google Ads management for builders chasing extension and loft conversion work. Campaigns aimed at homeowners with a budget. From &pound;950 setup and &pound;950 a month.",
+  "desc_plain": "Google Ads management for builders chasing extension and loft conversion work. Campaigns aimed at homeowners with a budget. From GBP 950 setup and GBP 950 a month.",
   "h1": "Google Ads for builders",
   "lede": "Extension and loft conversion enquiries from homeowners who have a property, a budget and a timescale, rather than people pricing an idea for some day.",
   "service_name": "Google Ads Management for Builders",
@@ -116,8 +116,8 @@ NICHES = [
   "slug": "roofers",
   "title": "Google Ads for Roofers: Re-roofs &amp; Storm Repairs | Alamex",
   "og_title": "Google Ads for Roofers | Alamex",
-  "desc": "Google Ads management for roofers. Exclusive re-roof and storm repair enquiries that come to you, not a lead sold to three rivals. From &pound;750 a month.",
-  "desc_plain": "Google Ads management for roofers. Exclusive re-roof and storm repair enquiries that come straight to you, not a directory lead sold to three rivals. From GBP 750 a month.",
+  "desc": "Google Ads management for roofers. Exclusive re-roof and storm repair enquiries that come to you, not a lead sold to three rivals. From &pound;950 a month.",
+  "desc_plain": "Google Ads management for roofers. Exclusive re-roof and storm repair enquiries that come straight to you, not a directory lead sold to three rivals. From GBP 950 a month.",
   "h1": "Google Ads for roofers",
   "lede": "Re-roofs and storm damage work, with the enquiry coming straight to you instead of to a directory that sells the same lead to three of your competitors.",
   "service_name": "Google Ads Management for Roofers",
@@ -138,8 +138,8 @@ NICHES = [
   "slug": "kitchen-fitters",
   "title": "Google Ads for Kitchen Fitters: Survey-Ready Leads | Alamex",
   "og_title": "Google Ads for Kitchen Fitters | Alamex",
-  "desc": "Google Ads management for kitchen fitters and showrooms. Campaigns tuned for survey-ready homeowners, not ideas browsers. From &pound;750 setup and &pound;750 a month.",
-  "desc_plain": "Google Ads management for kitchen fitters and showrooms. Campaigns tuned for survey-ready homeowners, not ideas browsers. From GBP 750 setup and GBP 750 a month.",
+  "desc": "Google Ads management for kitchen fitters and showrooms. Campaigns tuned for survey-ready homeowners, not ideas browsers. From &pound;950 setup and &pound;950 a month.",
+  "desc_plain": "Google Ads management for kitchen fitters and showrooms. Campaigns tuned for survey-ready homeowners, not ideas browsers. From GBP 950 setup and GBP 950 a month.",
   "h1": "Google Ads for kitchen fitters",
   "lede": "Enquiries from homeowners who are ready for a survey and a quote, rather than from people who are three years away from a decision and collecting pictures.",
   "service_name": "Google Ads Management for Kitchen Fitters",
@@ -160,8 +160,8 @@ NICHES = [
   "slug": "dentists",
   "title": "Google Ads for Dentists: Implants &amp; Invisalign | Alamex",
   "og_title": "Google Ads for Dentists | Alamex",
-  "desc": "Google Ads management for private dental practices: implants, Invisalign and cosmetic consultations, with NHS searches filtered out. From &pound;750 a month.",
-  "desc_plain": "Google Ads management for private dental practices. Campaigns for implants, Invisalign and cosmetic consultations, with NHS searches filtered out. From GBP 750 a month.",
+  "desc": "Google Ads management for private dental practices: implants, Invisalign and cosmetic consultations, with NHS searches filtered out. From &pound;950 a month.",
+  "desc_plain": "Google Ads management for private dental practices. Campaigns for implants, Invisalign and cosmetic consultations, with NHS searches filtered out. From GBP 950 a month.",
   "h1": "Google Ads for dentists",
   "lede": "Private treatment enquiries for implants, Invisalign and cosmetic work, with NHS and emergency searches filtered out before they spend your budget for you.",
   "service_name": "Google Ads Management for Dental Practices",
@@ -182,8 +182,8 @@ NICHES = [
   "slug": "bathroom-fitters",
   "title": "Google Ads for Bathroom Fitters: Wet Room Leads | Alamex",
   "og_title": "Google Ads for Bathroom Fitters | Alamex",
-  "desc": "Google Ads management for bathroom and wet room installers. Built for full installation enquiries, not tap replacements. From &pound;750 setup and &pound;750 a month.",
-  "desc_plain": "Google Ads management for bathroom and wet room installers. Built for full installation enquiries, not tap replacements. From GBP 750 setup and GBP 750 a month.",
+  "desc": "Google Ads management for bathroom and wet room installers. Built for full installation enquiries, not tap replacements. From &pound;950 setup and &pound;950 a month.",
+  "desc_plain": "Google Ads management for bathroom and wet room installers. Built for full installation enquiries, not tap replacements. From GBP 950 setup and GBP 950 a month.",
   "h1": "Google Ads for bathroom fitters",
   "lede": "Full bathroom and wet room installation enquiries from homeowners ready to book a survey, not from someone looking for a plumber to swap a tap.",
   "service_name": "Google Ads Management for Bathroom Fitters",
@@ -258,6 +258,7 @@ $faq_jsonld
         <a href="/seo-services/" class="nav__link">SEO/AEO</a>
         <a href="/google-ads/" class="nav__link nav__link--active">Google Ads</a>
         <a href="/use-ai-in-my-business/" class="nav__link">AI for Business</a>
+        <a href="/pricing/" class="nav__link">Pricing</a>
         <a href="/apps-by-alamex/" class="nav__link">Apps</a>
         <a href="/contact/" class="btn btn--primary btn--sm">Get in Touch</a>
       </nav>
@@ -276,7 +277,7 @@ $faq_jsonld
         <a href="/contact/" class="btn btn--white btn--lg" data-cta="contact" data-cta-position="hero">Get in Touch</a>
         <a href="#packs" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="view_packs" data-cta-position="hero">See the packs</a>
       </div>
-      <p style="font-size: 0.95rem; color: #cbd5e1; margin-top: var(--space-lg); max-width: 640px;"><strong style="color: #fff;">What happens next:</strong> a free half-hour call on your account and the jobs you want. If it makes sense, the next stage is Starter at &pound;750 setup plus &pound;750 a month.</p>
+      <p style="font-size: 0.95rem; color: #cbd5e1; margin-top: var(--space-lg); max-width: 640px;"><strong style="color: #fff;">What happens next:</strong> a free half-hour call on your account and the jobs you want. If it makes sense, the next stage is Starter at &pound;950 setup plus &pound;950 a month.</p>
       <p style="font-size: 0.9rem; color: #94a3b8; margin-top: var(--space-md);">Pack prices are ex-VAT, with VAT added at checkout. You pay Google directly for the ad spend. Thirty days' notice to cancel, any time.</p>
     </div>
   </section>
@@ -399,11 +400,11 @@ $faq_items
   <section class="cta-banner">
     <div class="container">
       <h2>$cta_heading</h2>
-      <p>Get in touch for a free call and we will tell you honestly whether paid search is worth it for you. If it is, the next stage is Starter at &pound;750 setup plus &pound;750 a month. If it is not, we will say so and you will have the plan anyway.</p>
+      <p>Get in touch for a free call and we will tell you honestly whether paid search is worth it for you. If it is, the next stage is Starter at &pound;950 setup plus &pound;950 a month. If it is not, we will say so and you will have the plan anyway.</p>
       <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center; margin-top: var(--space-xl);">
         <a href="/contact/" class="btn btn--white btn--lg" data-cta="contact" data-cta-position="footer">Get in Touch</a>
-        <!-- Stripe payment link, plink alamex_agency=starter. 750 setup + 750/mo, both ex-VAT. -->
-        <a href="https://buy.stripe.com/9B67sLaivb9A2rvfli1ck01" target="_blank" rel="noopener" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="start_starter" data-cta-position="footer">Or start Starter: &pound;750 setup</a>
+        <!-- Stripe payment link, plink alamex_agency=starter. 950 setup + 950/mo, both ex-VAT. -->
+        <a href="https://buy.stripe.com/9B67sLaivb9A2rvfli1ck01" target="_blank" rel="noopener" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="start_starter" data-cta-position="footer">Or start Starter: &pound;950 setup</a>
       </div>
     </div>
   </section>
@@ -430,6 +431,7 @@ $faq_items
           <ul class="footer__links">
             <li><a href="/about/">About Us</a></li>
             <li><a href="/contact/">Contact</a></li>
+            <li><a href="/pricing/">Pricing</a></li>
             <li><a href="/apps-by-alamex/">Apps by Alamex</a></li>
             <li><a href="/blog/">Blog</a></li>
             <li><a href="/free-tools/search-console-regex-filters/">Free GSC filters</a></li>
