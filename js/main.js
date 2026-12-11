@@ -108,7 +108,7 @@
 
   // --- CTA click tracking (GA4) ---
   // Any link with data-cta fires a select_promotion-style event so we can see
-  // lander CTA intent before any Stripe or calendar integration exists.
+  // lander CTA intent before any payment or calendar integration existed.
   if (typeof gtag === "function") { gtag("config", "AW-806204694"); }
 
   document.querySelectorAll("a[data-cta]").forEach(function (el) {

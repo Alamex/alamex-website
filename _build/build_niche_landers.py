@@ -38,7 +38,7 @@ FAQS = [
     ("Is my Google spend included?",
      "No. You pay Google directly with your own card, so the ad budget is yours and stays visible to you. Alamex bills the setup fee and the monthly management fee only."),
     ("Do I pay VAT on top?",
-     "Yes. Prices on this page are ex-VAT: Alamex Ltd is VAT registered, so VAT at the prevailing UK rate is added at checkout, and Starter is &pound;950 setup plus VAT and &pound;950 a month plus VAT. If you are VAT registered yourself you reclaim it in the normal way. Your Google ad spend is billed to you by Google, not by us."),
+     "Yes. Prices on this page are ex-VAT: Alamex Ltd is VAT registered, so VAT at the prevailing UK rate is added for UK clients, and Starter is &pound;950 setup plus VAT and &pound;950 a month plus VAT. If you are VAT registered yourself you reclaim it in the normal way. Your Google ad spend is billed to you by Google, not by us."),
     ("What is the difference between Starter and Growth?",
      "Scope and attention. Starter is one campaign type built and managed properly, for accounts spending up to about &pound;1.5k a month. Growth covers a wider account with more campaigns and more search term work, for roughly &pound;1.5k to &pound;5k a month of spend."),
     ("What do you mean by AI-written updates?",
@@ -278,7 +278,7 @@ $faq_jsonld
         <a href="#packs" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="view_packs" data-cta-position="hero">See the packs</a>
       </div>
       <p style="font-size: 0.95rem; color: #cbd5e1; margin-top: var(--space-lg); max-width: 640px;"><strong style="color: #fff;">What happens next:</strong> a free half-hour call on your account and the jobs you want. If it makes sense, the next stage is Starter at &pound;950 setup plus &pound;950 a month.</p>
-      <p style="font-size: 0.9rem; color: #94a3b8; margin-top: var(--space-md);">Pack prices are ex-VAT, with VAT added at checkout. You pay Google directly for the ad spend. Thirty days' notice to cancel, any time.</p>
+      <p style="font-size: 0.9rem; color: #94a3b8; margin-top: var(--space-md);">Pack prices are ex-VAT, with VAT added for UK clients. You pay Google directly for the ad spend. Thirty days' notice to cancel, any time.</p>
     </div>
   </section>
 
@@ -332,7 +332,7 @@ $notfor_items
     <div class="container">
       <div class="section-header text-center">
         <h2>Three packs, no proposals</h2>
-        <p>Setup fee plus a monthly management fee. All prices are ex-VAT and VAT is added at checkout. Your Google spend is separate and paid by you, directly to Google. Most people start with a free call, but if you already know what you want you can start today.</p>
+        <p>Setup fee plus a monthly management fee. All prices are ex-VAT and VAT is added for UK clients. Your Google spend is separate and paid by you, directly to Google. Most people start with a free call, or get in touch and we will talk it through.</p>
       </div>
       <div class="card-grid">
 $pack_cards
@@ -403,8 +403,7 @@ $faq_items
       <p>Get in touch for a free call and we will tell you honestly whether paid search is worth it for you. If it is, the next stage is Starter at &pound;950 setup plus &pound;950 a month. If it is not, we will say so and you will have the plan anyway.</p>
       <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center; margin-top: var(--space-xl);">
         <a href="/contact/" class="btn btn--white btn--lg" data-cta="contact" data-cta-position="footer">Get in Touch</a>
-        <!-- Stripe payment link, plink alamex_agency=starter. 950 setup + 950/mo, both ex-VAT. -->
-        <a href="https://buy.stripe.com/9B67sLaivb9A2rvfli1ck01" target="_blank" rel="noopener" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="start_starter" data-cta-position="footer">Or start Starter: &pound;950 setup</a>
+        <a href="/contact/" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="contact" data-cta-position="footer">Talk to us about Starter</a>
       </div>
     </div>
   </section>
