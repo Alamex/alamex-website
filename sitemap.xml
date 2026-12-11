@@ -110,6 +110,12 @@
   </url>
   <url><loc>https://alamex.com/hacked-x/</loc></url>
   <url>
+    <loc>https://alamex.com/free-tools/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://alamex.com/free-tools/search-console-regex-filters/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
