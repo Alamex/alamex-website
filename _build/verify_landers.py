@@ -32,7 +32,7 @@ for p in sorted(glob.glob(os.path.join(ROOT,"google-ads","*","index.html"))):
         try: json.loads(m)
         except Exception as e: probs.append("bad JSON-LD: %s"%e)
     for need in ['class="page-header"','class="cta-banner"','class="footer"','js/main.js',
-                 '../../css/style.css','id="nav-toggle"','&pound;750','&pound;1,250','&pound;2,000',
+                 '../../css/style.css','id="nav-toggle"','&pound;950','&pound;1,250','&pound;2,000',
                  'thirty days','directly to Google','Anonymised client account','robots" content="index, follow']:
         if need not in s: probs.append("missing: %s"%need)
     if s.count("<h1")!=1: probs.append("h1 count %d"%s.count("<h1"))
