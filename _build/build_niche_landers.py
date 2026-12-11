@@ -403,7 +403,7 @@ $faq_items
       <p>Get in touch for a free call and we will tell you honestly whether paid search is worth it for you. If it is, the next stage is Starter at &pound;950 setup plus &pound;950 a month. If it is not, we will say so and you will have the plan anyway.</p>
       <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); justify-content: center; margin-top: var(--space-xl);">
         <a href="/contact/" class="btn btn--white btn--lg" data-cta="contact" data-cta-position="footer">Get in Touch</a>
-        <a href="/contact/" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="contact" data-cta-position="footer">Talk to us about Starter</a>
+        <a href="/pricing/" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="pricing" data-cta-position="footer">See our pricing</a>
       </div>
     </div>
   </section>
