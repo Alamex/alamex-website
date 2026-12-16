@@ -260,6 +260,7 @@ $faq_jsonld
         <a href="/use-ai-in-my-business/" class="nav__link">AI for Business</a>
         <a href="/pricing/" class="nav__link">Pricing</a>
         <a href="/apps-by-alamex/" class="nav__link">Apps</a>
+        <a href="/free-tools/" class="nav__link">Free tools</a>
         <a href="/contact/" class="btn btn--primary btn--sm">Get in Touch</a>
       </nav>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
