@@ -233,6 +233,15 @@ TEMPLATE = Template(r"""<!DOCTYPE html>
   <meta property="og:description" content="$desc">
   <meta property="og:url" content="https://alamex.com/google-ads/$slug/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://alamex.com/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alamex Digital: Fast websites, SEO &amp; Google Ads">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="$og_title">
+  <meta name="twitter:description" content="$desc">
+  <meta name="twitter:image" content="https://alamex.com/images/og-image.png">
+  <meta name="twitter:image:alt" content="Alamex Digital: Fast websites, SEO &amp; Google Ads">
 
   <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css?v=20261126g">
