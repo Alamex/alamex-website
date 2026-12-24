@@ -120,6 +120,12 @@
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://alamex.com/blog/10-minute-google-search-console-audit/</loc>
+    <lastmod>2027-01-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url><loc>https://alamex.com/hacked-x/</loc></url>
   <url>
     <loc>https://alamex.com/free-tools/search-console-regex-filters/</loc>
