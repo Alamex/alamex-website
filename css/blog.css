@@ -58,3 +58,8 @@
 @media (max-width: 640px) {
   .case-link .btn { white-space: normal; text-align: center; max-width: 100%; }
 }
+
+/* Inline code and code blocks in playbook posts */
+.post-body code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; background: var(--off-white); border: 1px solid var(--border); border-radius: 4px; padding: 0.1em 0.35em; color: var(--navy); overflow-wrap: anywhere; }
+.post-code { background: var(--navy); border-radius: 8px; padding: var(--space-md) var(--space-lg); overflow-x: auto; margin: var(--space-lg) 0; }
+.post-code code { background: none; border: 0; padding: 0; color: #fff; font-size: 0.9rem; }
