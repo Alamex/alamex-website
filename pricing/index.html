@@ -19,12 +19,12 @@
     gtag('config', 'G-K8MTETS33F');
   </script>
   <title>Pricing: Websites, Google Ads and SEO | Alamex</title>
-  <meta name="description" content="Alamex pricing: websites from &pound;450 a month, Google Ads from &pound;950 a month, or both from &pound;1,400 a month. Clear monthly prices, ex-VAT, to get you more customers.">
+  <meta name="description" content="Alamex pricing: websites &pound;950 setup plus maintenance from &pound;450 a month, Google Ads from &pound;950 a month, or both from &pound;1,400 a month. Clear prices, ex-VAT, to get you more customers.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://alamex.com/pricing/">
 
   <meta property="og:title" content="Pricing: Websites, Google Ads and SEO | Alamex">
-  <meta property="og:description" content="Websites from &pound;450 a month, Google Ads from &pound;950 a month, or both together from &pound;1,400 a month. Clear monthly prices from Alamex, all ex-VAT.">
+  <meta property="og:description" content="Websites &pound;950 setup plus maintenance from &pound;450 a month (3-month minimum), Google Ads from &pound;950 a month, or both together from &pound;1,400 a month. Clear prices from Alamex, all ex-VAT.">
   <meta property="og:url" content="https://alamex.com/pricing/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://alamex.com/images/og-image.png">
@@ -33,7 +33,7 @@
   <meta property="og:image:alt" content="Alamex Digital: Fast websites, SEO &amp; Google Ads">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pricing: Websites, Google Ads and SEO | Alamex">
-  <meta name="twitter:description" content="Websites from &pound;450 a month, Google Ads from &pound;950 a month, or both together from &pound;1,400 a month. Clear monthly prices from Alamex, all ex-VAT.">
+  <meta name="twitter:description" content="Websites &pound;950 setup plus maintenance from &pound;450 a month (3-month minimum), Google Ads from &pound;950 a month, or both together from &pound;1,400 a month. Clear prices from Alamex, all ex-VAT.">
   <meta name="twitter:image" content="https://alamex.com/images/og-image.png">
   <meta name="twitter:image:alt" content="Alamex Digital: Fast websites, SEO &amp; Google Ads">
   <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -79,7 +79,11 @@
         "name": "Website plan",
         "url": "https://alamex.com/pricing/#website",
         "priceCurrency": "GBP",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "450", "priceCurrency": "GBP", "unitText": "MONTH", "valueAddedTaxIncluded": false }
+        "description": "£950 one-off setup fee plus maintenance from £450 a month, depending on site size. 3-month minimum, then cancel with 30 days' notice. Ex-VAT.",
+        "priceSpecification": [
+          { "@type": "UnitPriceSpecification", "price": "950", "priceCurrency": "GBP", "name": "One-off setup fee", "valueAddedTaxIncluded": false },
+          { "@type": "UnitPriceSpecification", "minPrice": "450", "priceCurrency": "GBP", "unitText": "MONTH", "name": "Monthly maintenance", "valueAddedTaxIncluded": false }
+        ]
       },
       {
         "@type": "Offer",
@@ -94,7 +98,11 @@
         "name": "Website and Google Ads together",
         "url": "https://alamex.com/pricing/#together",
         "priceCurrency": "GBP",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "1400", "priceCurrency": "GBP", "unitText": "MONTH", "valueAddedTaxIncluded": false }
+        "description": "From £1,400 a month (website plan from £450 plus Google Ads Starter £950), with a £1,500 combined one-off setup with Starter. 3-month minimum on the website plan, then 30 days' notice on both. Ex-VAT.",
+        "priceSpecification": [
+          { "@type": "UnitPriceSpecification", "price": "1500", "priceCurrency": "GBP", "name": "Combined one-off setup with Google Ads Starter", "valueAddedTaxIncluded": false },
+          { "@type": "UnitPriceSpecification", "minPrice": "1400", "priceCurrency": "GBP", "unitText": "MONTH", "name": "Monthly", "valueAddedTaxIncluded": false }
+        ]
       }
     ]
   }
@@ -127,7 +135,7 @@
   <section class="page-header">
     <div class="container">
       <h1>Pricing</h1>
-      <p>Everything we do is aimed at one thing: getting you more customers. Here is what it costs, in plain monthly prices.</p>
+      <p>Everything we do is aimed at one thing: getting you more customers. Here is what it costs, in plain prices.</p>
       <div style="display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl);">
         <a href="#plans" class="btn btn--white btn--lg" data-cta="pricing_plans" data-cta-position="hero">See the plans</a>
         <a href="/contact/" class="btn btn--outline btn--lg" style="border-color: rgba(255,255,255,0.35); color: #fff;" data-cta="contact" data-cta-position="hero">Get in Touch</a>
@@ -143,15 +151,17 @@
 
         <div class="card price-card" id="website" style="scroll-margin-top: 88px;">
           <h2 style="font-size: 1.4rem;">Website</h2>
-          <div class="stat__number" style="font-size: 2rem; margin-bottom: var(--space-xs);">from &pound;450</div>
-          <div class="stat__label" style="margin-bottom: var(--space-md);">a month, plus VAT</div>
-          <p>We build your website, then look after it. Monthly only, with a 12-month minimum. The monthly price depends on the size of the site; we'll quote after a short call.</p>
+          <div class="stat__number" style="font-size: 2rem; margin-bottom: var(--space-xs);">&pound;950</div>
+          <div class="stat__label" style="margin-bottom: var(--space-md);">setup, one-off, plus VAT</div>
+          <p style="font-weight: 600; color: var(--navy); margin-bottom: var(--space-sm);">then maintenance from &pound;450 a month, plus VAT</p>
+          <p>We build your website, then look after it. The monthly price depends on the size of the site; we'll quote after a short call.</p>
           <ul class="feature-list">
             <li><span class="feature-list__check">&check;</span><div>We design and build the site</div></li>
             <li><span class="feature-list__check">&check;</span><div>Hosting, and keeping it fast and secure</div></li>
             <li><span class="feature-list__check">&check;</span><div>Changes when you need them</div></li>
             <li><span class="feature-list__check">&check;</span><div>Basic search setup: page titles, descriptions and sitemap</div></li>
           </ul>
+          <p class="price-note">3-month minimum, then cancel with 30 days' notice.</p>
           <div class="price-card__cta">
             <a href="/contact/" class="btn btn--primary" data-cta="contact" data-cta-position="pricing_website">Talk to us about a website</a>
           </div>
@@ -176,15 +186,16 @@
         <div class="card price-card price-card--featured" id="together" style="scroll-margin-top: 88px;">
           <div><span class="price-tag">Website + Google Ads</span></div>
           <h2 style="font-size: 1.4rem;">Both together</h2>
-          <div class="stat__number" style="font-size: 2rem; margin-bottom: var(--space-xs);">from &pound;1,400</div>
-          <div class="stat__label" style="margin-bottom: var(--space-md);">a month, plus VAT</div>
+          <div class="stat__number" style="font-size: 2rem; margin-bottom: var(--space-xs);">&pound;1,500</div>
+          <div class="stat__label" style="margin-bottom: var(--space-md);">combined setup, one-off, plus VAT</div>
+          <p style="font-weight: 600; color: var(--navy); margin-bottom: var(--space-sm);">then from &pound;1,400 a month, plus VAT</p>
           <p>The website plan (from &pound;450) and Google Ads Starter (&pound;950) together. A fast website built to turn visitors into enquiries, and ads that bring the visitors.</p>
           <ul class="feature-list">
             <li><span class="feature-list__check">&check;</span><div>Everything in the website plan</div></li>
             <li><span class="feature-list__check">&check;</span><div>Everything in Google Ads Starter</div></li>
             <li><span class="feature-list__check">&check;</span><div>One team looking after both</div></li>
           </ul>
-          <p class="price-note">Google Ads setup is &pound;950, as for Starter on its own. The website plan's 12-month minimum applies. Spending more than &pound;1.5k a month with Google? Growth or Scale can be added to the website plan instead.</p>
+          <p class="price-note">The &pound;1,500 combined setup with Starter saves &pound;400 compared with taking both separately (&pound;950 + &pound;950). Add Growth or Scale instead and you still save &pound;400 on the combined setup. 3-month minimum on the website plan, then 30 days' notice on both. Spending more than &pound;1.5k a month with Google? Growth or Scale can be added to the website plan instead.</p>
           <div class="price-card__cta">
             <a href="/contact/" class="btn btn--primary" data-cta="contact" data-cta-position="pricing_together">Talk to us about both</a>
           </div>
