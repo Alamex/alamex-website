@@ -53,6 +53,23 @@
     if (urlParams.get('sent') === 'true') {
       form.style.display = 'none';
       formSuccess.style.display = 'block';
+      // Confirmed Formspree submission: record a GA4 lead once per session.
+      if (window.location.pathname.indexOf('/contact') === 0) {
+        var leadKey = 'alamex_generate_lead';
+        var already = false;
+        try { already = sessionStorage.getItem(leadKey) === '1'; } catch (e) {}
+        if (!already) {
+          try { sessionStorage.setItem(leadKey, '1'); } catch (e) {}
+          window.dataLayer = window.dataLayer || [];
+          if (typeof window.gtag !== 'function') {
+            window.gtag = function () { window.dataLayer.push(arguments); };
+          }
+          window.gtag('event', 'generate_lead', {
+            event_category: 'contact',
+            page_path: window.location.pathname
+          });
+        }
+      }
       // Clean up the URL
       if (window.history.replaceState) {
         window.history.replaceState({}, document.title, window.location.pathname);

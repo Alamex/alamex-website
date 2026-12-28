@@ -1,0 +1,48 @@
+/* Google Ads cost and ROI calculator, and the free tools hub */
+.calc-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-xl); align-items: start; }
+.calc-panel { background: var(--white); border: 1px solid var(--border); border-radius: 8px; padding: var(--space-xl); }
+.calc-panel h2 { font-size: 1.25rem; margin-bottom: var(--space-md); }
+.calc-market { display: inline-flex; border: 1.5px solid var(--border); border-radius: 999px; padding: 3px; margin-bottom: var(--space-lg); background: var(--off-white); }
+.calc-market button { font: inherit; font-weight: 600; font-size: 0.95rem; border: 0; background: transparent; color: var(--navy); padding: 0.45rem 1rem; border-radius: 999px; cursor: pointer; }
+.calc-market button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.calc-market button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+.calc-presets { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-lg); }
+.calc-presets button { font: inherit; font-size: 0.88rem; font-weight: 600; border: 1.5px solid var(--border); background: var(--white); color: var(--navy); border-radius: 999px; padding: 0.35rem 0.85rem; cursor: pointer; }
+.calc-presets button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: #eff6ff; }
+.calc-presets button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+.calc-field { margin-bottom: var(--space-md); }
+.calc-field label { display: block; font-weight: 600; color: var(--navy); margin-bottom: 0.3rem; font-size: 0.95rem; }
+.calc-field .calc-hint { display: block; font-weight: 400; color: var(--text-light); font-size: 0.85rem; }
+.calc-input { display: flex; align-items: center; border: 1.5px solid var(--border); border-radius: 6px; background: var(--white); overflow: hidden; }
+.calc-input:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15); }
+.calc-input span { padding: 0 0.75rem; color: var(--text-light); font-weight: 600; background: var(--off-white); align-self: stretch; display: flex; align-items: center; }
+.calc-input input { flex: 1 1 auto; min-width: 0; border: 0; font: inherit; padding: 0.65rem 0.75rem; color: var(--navy); background: transparent; }
+.calc-input input:focus { outline: none; }
+.calc-note { font-size: 0.88rem; color: var(--text-light); margin: var(--space-sm) 0 0; }
+.calc-results { background: var(--navy); color: #e2e8f0; border-radius: 8px; padding: var(--space-xl); }
+.calc-results h2 { color: #fff; font-size: 1.25rem; margin-bottom: var(--space-md); }
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+.calc-metric { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; padding: 0.8rem 0.9rem; }
+.calc-metric dt { font-size: 0.8rem; color: #cbd5e1; margin: 0 0 0.15rem; }
+.calc-metric dd { margin: 0; font-size: 1.35rem; font-weight: 700; color: #fff; line-height: 1.2; overflow-wrap: anywhere; }
+.calc-pack { margin-top: var(--space-lg); padding-top: var(--space-lg); border-top: 1px solid rgba(255,255,255,0.15); }
+.calc-pack h3 { color: #fff; font-size: 1.05rem; margin-bottom: var(--space-xs); }
+.calc-pack p { margin-bottom: var(--space-sm); color: #e2e8f0; }
+.calc-pack .calc-fee-note { font-size: 0.85rem; color: #cbd5e1; margin-bottom: 0; }
+.calc-error { color: #fecaca; margin: 0; }
+.calc-links { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-lg); }
+.tool-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl); }
+.tool-card { display: flex; flex-direction: column; }
+.tool-card h2 { font-size: 1.3rem; }
+.tool-card .post-tag { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); margin-bottom: var(--space-sm); }
+.tool-card .btn { margin-top: auto; align-self: flex-start; }
+.faq details { border-bottom: 1px solid var(--border); padding: var(--space-md) 0; }
+.faq summary { font-weight: 600; color: var(--navy); cursor: pointer; }
+.faq details p { margin: var(--space-sm) 0 0; }
+@media (max-width: 860px) {
+  .calc-layout, .tool-grid { grid-template-columns: 1fr; }
+  .calc-panel, .calc-results { padding: var(--space-lg); }
+}
+@media (max-width: 420px) {
+  .calc-grid { grid-template-columns: 1fr; }
+}
