@@ -10,8 +10,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0f1b2d">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K8MTETS33F"></script>
+  <!-- Google tag (gtag.js): loaded just after the page first appears, to keep mobile speed high -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -38,7 +37,7 @@
   <meta name="twitter:image:alt" content="Alamex Digital: Fast websites, SEO &amp; Google Ads">
   <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/style.css?v=20261210c">
-  <link rel="stylesheet" href="/css/blog.css?v=20261210d">
+  <link rel="stylesheet" href="/css/blog.css?v=20261224a">
 
   <script type="application/ld+json">
   {
@@ -49,8 +48,8 @@
     "image": [
       "https://alamex.com/images/og-image.png"
     ],
-    "datePublished": "2027-01-05",
-    "dateModified": "2027-01-05",
+    "datePublished": "2026-12-28",
+    "dateModified": "2026-12-28",
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://alamex.com/blog/aws-model-for-agencies-founder-operators/"
@@ -78,14 +77,12 @@
     <div class="container header__inner">
       <a href="/" class="logo">Alamex<span>.</span></a>
       <nav class="nav" id="nav" aria-label="Main navigation">
-        <a href="/" class="nav__link">Home</a>
-        <a href="/about/" class="nav__link">About</a>
         <a href="/website-design/" class="nav__link">Websites</a>
         <a href="/seo-services/" class="nav__link">SEO/AEO</a>
         <a href="/google-ads/" class="nav__link">Google Ads</a>
-        <a href="/use-ai-in-my-business/" class="nav__link">AI for Business</a>
         <a href="/pricing/" class="nav__link">Pricing</a>
-        <a href="/apps-by-alamex/" class="nav__link">Apps</a>
+        <a href="/blog/" class="nav__link nav__link--active">Blog</a>
+        <a href="/about/" class="nav__link">About</a>
         <a href="/contact/" class="btn btn--primary btn--sm">Get in Touch</a>
       </nav>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
@@ -99,7 +96,7 @@
     <div class="container container--narrow">
       <h1>The AWS Model for Agencies: Why We Spent Our Own Ad Budget First</h1>
       <p>Amazon didn't set out to be a hosting company, and we didn't set out to be an agency. Both grew out of something we had to get very good at for ourselves first.</p>
-      <div class="post-meta"><span>Our approach</span><span>By Neil Stanley</span><span><time datetime="2027-01-05">5 January 2027</time></span></div>
+      <div class="post-meta"><span>Our approach</span><span>By Neil Stanley</span><span><time datetime="2026-12-28">28 December 2026</time></span></div>
     </div>
   </section>
 
@@ -214,5 +211,24 @@
   </footer>
 
   <script src="/js/main.js?v=20261210c" defer></script>
+  <script>
+    (function () {
+      var loaded = false;
+      function loadTag() {
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-K8MTETS33F';
+        document.head.appendChild(s);
+      }
+      function schedule() { setTimeout(loadTag, 4000); }
+      if (document.readyState === 'complete') { schedule(); }
+      else { window.addEventListener('load', schedule); }
+      ['scroll', 'pointerdown', 'keydown', 'touchstart'].forEach(function (e) {
+        window.addEventListener(e, loadTag, { once: true, passive: true });
+      });
+    })();
+  </script>
 </body>
 </html>
