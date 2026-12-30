@@ -440,7 +440,7 @@ $faq_items
             <li><a href="/pricing/">Pricing</a></li>
             <li><a href="/apps-by-alamex/">Apps by Alamex</a></li>
             <li><a href="/blog/">Blog</a></li>
-            <li><a href="/free-tools/search-console-regex-filters/">Free GSC filters</a></li>
+            <li><a href="/free-tools/">Free tools</a></li>
           </ul>
         </div>
         <div>
